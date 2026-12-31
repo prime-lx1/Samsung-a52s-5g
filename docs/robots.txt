@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prime-021.github.io/Samsung-a52s-5g/sitemap.xml
+Sitemap: https://prime-lx1.github.io/Samsung-a52s-5g/sitemap.xml
